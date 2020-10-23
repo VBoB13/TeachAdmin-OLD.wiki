@@ -9,16 +9,12 @@ The following will be displayed:
     - Homerooms
     - Subjects
     - Students
-2. As well as some more general statistics about each homeroom, subject and possibly student. Statistics that will be shown include:
+2. As well as some more general statistics about each homeroom and subject. Statistics that will be shown include:
     - Homerooms'
         - Avg. scores
         - Median scores
         - Std. deviations
     - Subjects'
-        - Avg. scores
-        - Median scores
-        - Std. deviations
-    - Students'
         - Avg. scores
         - Median scores
         - Std. deviations
