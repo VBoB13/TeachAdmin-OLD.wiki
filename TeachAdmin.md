@@ -11,6 +11,7 @@ Since the idea is that teachers are going to use this platform as a substitute f
 3. **Easily interpreted statistics** _that hints teachers_ about aspects not easily noticed by the general teacher and promotes actions by the teacher.
 These 3 points simply proves the fact that easy-to-use services prevails in the end, but it's also not the final recipe.
 
+
 ## TeachAdmin: Mid-term 😅 
 In order for these points to be met, some basic research on demand must be made. Thus far, the scope of this demand research is very narrow (pretty much my wife and a few friends...) and I definitely intend to increase the scope of this research in order to improve the platform further.
 Therefore, plans for more extensive research will be put in place in order to meet the long term goals for the project. One of the methods that I personally foresee end up being used (but not limited to) is a simple polling mechanism on the platform that shows what functionality teachers would like to see implemented etc.
@@ -20,7 +21,7 @@ As this functionality in and of itself would bring up previously (possibly) unth
 Personally, I feel like a simple communication sub-app could be implemented into the platform to make it easier for teachers to provide direct feedback to their students' parents. Besides providing feedback, there should also be functionality available to:
 
 2. **Communication sub-app** to support communication between teacher and students and/or parents.
-3. **Making each student's data sharable** to the parents (obviously not completely open).
+3. **Making each student's data sharable** to the parents through generating PDF-files which the teacher can then present to parents and/or management.
 
 This might seem like a "grey area" in terms of morality to many, and I understand the concern. Many people argue that we shouldn't want to track so much data about students since we don't want people to be tracked through data in general.
 If we decide to go down this path, however, we **will fail** in trying to get a complete picture about each and every student. Besides, most teachers are already "tracking" students through data by putting them into excel-sheets and whatnot, so I personally feel that as long as _the focus is on understanding the data itself and **not** the identity of the students_, this can be accomplished.
